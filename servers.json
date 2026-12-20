@@ -1,0 +1,53 @@
+{
+  "packages": [
+    {
+      "name": "SILVER",
+      "color": "#B8C0CC",
+      "urls": [
+        "http://9t9.info",
+        "http://xtv.ooo:8080",
+        "http://oplexy.xyz:8080"
+      ]
+    },
+    {
+      "name": "GOLD",
+      "color": "#E0A81E",
+      "urls": [
+        "http://hexa4k.asia:80",
+        "http://hexa4k.net:80",
+        "http://hexa4k.xyz:80"
+      ]
+    },
+    {
+      "name": "PLATINUM",
+      "color": "#8FA3BF",
+      "urls": [
+        "https://pak.platinumx.site",
+        "https://platinumx.site",
+        "https://pak.filex.one",
+        "https://pak.filex.work"
+      ]
+    },
+    {
+      "name": "DIAMOND",
+      "color": "#2F9BE8",
+      "urls": [
+        "http://geoiptv.one:80",
+        "http://Cyberiptv.cloud",
+        "http://pedro007.net",
+        "http://mamaki.eu"
+      ]
+    },
+    {
+      "name": "TITANIUM",
+      "color": "#6E7482",
+      "urls": [
+        "http://vyxo.digital:80",
+        "http://zumhd.live:80",
+        "http://zumhd.online:80",
+        "http://zumhd.site:80",
+        "http://zumsmart.live:80"
+      ]
+    }
+  ]
+}
